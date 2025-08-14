@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Server.csproj|c:\\users\\laptop\\source\\repos\\be_hoc_wpf\\bai1_2\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Server.csproj|solutionrelative:bai1_2\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Server.csproj|c:\\users\\laptop\\source\\repos\\be_hoc_wpf\\bai1_2\\utils\\checktypeutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Server.csproj|solutionrelative:bai1_2\\utils\\checktypeutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Bai1_2.csproj|c:\\users\\laptop\\source\\repos\\be_hoc_wpf\\bai1_2\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Bai1_2.csproj|solutionrelative:bai1_2\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Bai1_2.csproj|c:\\users\\laptop\\source\\repos\\be_hoc_wpf\\bai1_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4A93A6D-CC5D-4576-ADC8-42200B345535}|Bai1_2\\Bai1_2.csproj|solutionrelative:bai1_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DFF9AB6-1861-4E65-8618-12C74C7B94B8}|ClientSide\\Client.csproj|c:\\users\\laptop\\source\\repos\\be_hoc_wpf\\clientside\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DFF9AB6-1861-4E65-8618-12C74C7B94B8}|ClientSide\\Client.csproj|solutionrelative:clientside\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DFF9AB6-1861-4E65-8618-12C74C7B94B8}|ClientSide\\ClientSide.csproj|c:\\users\\laptop\\source\\repos\\be_hoc_wpf\\clientside\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DFF9AB6-1861-4E65-8618-12C74C7B94B8}|ClientSide\\ClientSide.csproj|solutionrelative:clientside\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckTypeUtil.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\Utils\\CheckTypeUtil.cs",
+              "RelativeDocumentMoniker": "Bai1_2\\Utils\\CheckTypeUtil.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\Utils\\CheckTypeUtil.cs",
+              "RelativeToolTip": "Bai1_2\\Utils\\CheckTypeUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:51:19.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientHandler.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\ClientHandler.cs",
+              "RelativeDocumentMoniker": "Bai1_2\\ClientHandler.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\ClientHandler.cs",
+              "RelativeToolTip": "Bai1_2\\ClientHandler.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwCgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:32:34.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\ClientSide\\Client.cs",
+              "RelativeDocumentMoniker": "ClientSide\\Client.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\ClientSide\\Client.cs",
+              "RelativeToolTip": "ClientSide\\Client.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:52:20.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\ClientSide\\Program.cs",
+              "RelativeDocumentMoniker": "ClientSide\\Program.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\ClientSide\\Program.cs",
+              "RelativeToolTip": "ClientSide\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:47:27.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Server.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\Server.cs",
+              "RelativeDocumentMoniker": "Bai1_2\\Server.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\Server.cs",
+              "RelativeToolTip": "Bai1_2\\Server.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:32:12.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\Program.cs",
+              "RelativeDocumentMoniker": "Bai1_2\\Program.cs",
+              "ToolTip": "C:\\Users\\LAPTOP\\source\\repos\\Be_hoc_wpf\\Bai1_2\\Program.cs",
+              "RelativeToolTip": "Bai1_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:27:58.17Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

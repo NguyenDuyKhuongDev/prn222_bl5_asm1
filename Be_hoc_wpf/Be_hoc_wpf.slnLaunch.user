@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Bai1_2\\Server.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "ClientSide\\Client.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

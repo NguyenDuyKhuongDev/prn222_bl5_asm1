@@ -1,0 +1,14 @@
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\bin\Debug\net6.0\Bai1.exe
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\bin\Debug\net6.0\Bai1.deps.json
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\bin\Debug\net6.0\Bai1.runtimeconfig.json
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\bin\Debug\net6.0\Bai1.dll
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\bin\Debug\net6.0\Bai1.pdb
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\Bai1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\Bai1.AssemblyInfoInputs.cache
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\Bai1.AssemblyInfo.cs
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\Bai1.csproj.CoreCompileInputs.cache
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\Bai1.dll
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\refint\Bai1.dll
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\Bai1.pdb
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\Bai1.genruntimeconfig.cache
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\Bai1_2\obj\Debug\net6.0\ref\Bai1.dll

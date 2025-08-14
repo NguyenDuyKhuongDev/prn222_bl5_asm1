@@ -1,0 +1,2 @@
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\ClientSide\bin\Debug\net6.0\Client.exe
+C:\Users\LAPTOP\source\repos\Be_hoc_wpf\ClientSide\bin\Debug\net6.0\Client.dll
